@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Preprocessing Pipeline</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="card">
+
+            <h1>🧹 Data Preprocessing Pipeline</h1>
+
+            <p>
+                Upload a CSV dataset and let the pipeline automatically
+                inspect, clean, transform and analyze your data.
+            </p>
+
+            <hr>
+
+            <h2>📤 Upload Your Dataset</h2>
+
+            <form
+                action="/upload"
+                method="POST"
+                enctype="multipart/form-data"
+                onsubmit="startProcessing()"
+            >
+
+                <input
+                    type="file"
+                    name="file"
+                    accept=".csv"
+                    required
+                >
+
+                <br>
+
+    <button type="submit" id="processButton">
+        🚀 Process Dataset
+    </button>
+
+</form>
+
+<div id="loadingMessage" style="display: none;">
+    <p>⏳ Processing your dataset...</p>
+    <p>Please wait while we clean and analyze your data.</p>
+</div>
+
+<script>
+function startProcessing() {
+
+    const button = document.getElementById("processButton");
+    const message = document.getElementById("loadingMessage");
+
+    button.disabled = true;
+    button.innerHTML = "⏳ Processing...";
+
+    message.style.display = "block";
+}
+</script>
+
+        </div>
+
+
+        <div class="card">
+
+            <h2>⚙️ What This Pipeline Does</h2>
+
+            <p>🔍 Inspects your dataset</p>
+            <p>🗑️ Removes duplicate records</p>
+            <p>🩹 Handles missing values</p>
+            <p>📦 Detects outliers</p>
+            <p>🔤 Encodes categorical data</p>
+            <p>📏 Scales numerical data</p>
+            <p>📊 Generates visual reports</p>
+            <p>⭐ Calculates a data quality score</p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>

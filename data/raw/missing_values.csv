@@ -1,0 +1,6 @@
+Name,Age,Salary,Department
+Alice,21,45000,IT
+Bob,,50000,HR
+Charlie,23,,IT
+David,22,48000,
+Eva,21,52000,Finance

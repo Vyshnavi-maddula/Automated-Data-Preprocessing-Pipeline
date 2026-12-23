@@ -1,0 +1,153 @@
+2026-07-30 21:34:07,773 - INFO - Dataset Loaded Successfully
+2026-07-30 21:34:07,989 - INFO - Dataset Validation Completed
+2026-07-30 21:34:08,082 - INFO - Duplicate Rows Removed
+2026-07-30 21:34:08,169 - INFO - Missing Values Handled
+2026-07-30 21:34:08,237 - INFO - Outlier Detection Completed
+2026-07-30 21:34:08,251 - INFO - Categorical Encoding Completed
+2026-07-30 21:34:08,451 - INFO - Feature Scaling Completed
+2026-07-30 21:34:08,510 - INFO - HTML Report Generated
+2026-07-30 21:34:08,511 - INFO - Pipeline Completed Successfully
+2026-08-03 10:13:14,223 - INFO - Dataset Loaded Successfully
+2026-08-03 10:13:14,434 - INFO - Dataset Validation Completed
+2026-08-03 10:13:14,510 - INFO - Duplicate Rows Removed
+2026-08-03 10:13:14,596 - INFO - Missing Values Handled
+2026-08-03 10:13:14,632 - INFO - Outlier Detection Completed
+2026-08-03 10:13:14,662 - INFO - Categorical Encoding Completed
+2026-08-03 10:13:14,866 - INFO - Feature Scaling Completed
+2026-08-03 10:15:31,020 - INFO - Dataset Loaded Successfully
+2026-08-03 10:15:31,039 - INFO - Dataset Validation Completed
+2026-08-03 10:15:31,046 - INFO - Duplicate Rows Removed
+2026-08-03 10:15:31,055 - INFO - Missing Values Handled
+2026-08-03 10:15:31,081 - INFO - Outlier Detection Completed
+2026-08-03 10:15:31,093 - INFO - Categorical Encoding Completed
+2026-08-03 10:15:31,180 - INFO - Feature Scaling Completed
+2026-08-03 10:21:47,419 - INFO - Dataset Loaded Successfully
+2026-08-03 10:21:47,449 - INFO - Dataset Validation Completed
+2026-08-03 10:21:47,486 - INFO - Duplicate Rows Removed
+2026-08-03 10:21:47,513 - INFO - Missing Values Handled
+2026-08-03 10:21:47,543 - INFO - Outlier Detection Completed
+2026-08-03 10:21:47,560 - INFO - Categorical Encoding Completed
+2026-08-03 10:21:47,613 - INFO - Feature Scaling Completed
+2026-08-03 10:24:51,531 - INFO - Dataset Loaded Successfully
+2026-08-03 10:24:51,548 - INFO - Dataset Validation Completed
+2026-08-03 10:24:51,556 - INFO - Duplicate Rows Removed
+2026-08-03 10:24:51,567 - INFO - Missing Values Handled
+2026-08-03 10:24:51,715 - INFO - Outlier Detection Completed
+2026-08-03 10:24:51,746 - INFO - Categorical Encoding Completed
+2026-08-03 10:24:51,774 - INFO - Feature Scaling Completed
+2026-08-03 10:24:53,805 - INFO - HTML Report Generated
+2026-08-03 10:24:53,805 - INFO - Pipeline Completed Successfully
+2026-08-03 10:27:46,894 - INFO - Dataset Loaded Successfully
+2026-08-03 10:27:46,914 - INFO - Dataset Validation Completed
+2026-08-03 10:27:46,922 - INFO - Duplicate Rows Removed
+2026-08-03 10:27:46,934 - INFO - Missing Values Handled
+2026-08-03 10:27:46,961 - INFO - Outlier Detection Completed
+2026-08-03 10:27:46,971 - INFO - Categorical Encoding Completed
+2026-08-03 10:27:47,166 - INFO - Feature Scaling Completed
+2026-08-03 10:27:48,956 - INFO - HTML Report Generated
+2026-08-03 10:27:48,956 - INFO - Pipeline Completed Successfully
+2026-08-03 10:38:08,106 - INFO - Dataset Loaded Successfully
+2026-08-03 10:38:08,122 - INFO - Dataset Validation Completed
+2026-08-03 10:38:08,134 - INFO - Duplicate Rows Removed
+2026-08-03 10:38:08,142 - INFO - Missing Values Handled
+2026-08-03 10:38:08,163 - INFO - Outlier Detection Completed
+2026-08-03 10:38:08,171 - INFO - Categorical Encoding Completed
+2026-08-03 10:38:08,211 - INFO - Feature Scaling Completed
+2026-08-03 10:38:10,016 - INFO - HTML Report Generated
+2026-08-03 10:38:10,016 - INFO - Pipeline Completed Successfully
+2026-08-03 11:40:16,363 - INFO - Dataset Loaded Successfully
+2026-08-03 11:40:16,382 - INFO - Dataset Validation Completed
+2026-08-03 11:40:16,389 - INFO - Duplicate Rows Removed
+2026-08-03 11:40:16,401 - INFO - Missing Values Handled
+2026-08-03 11:40:16,416 - INFO - Outlier Detection Completed
+2026-08-03 11:40:16,423 - INFO - Categorical Encoding Completed
+2026-08-03 11:40:16,460 - INFO - Feature Scaling Completed
+2026-08-03 11:40:18,336 - INFO - HTML Report Generated
+2026-08-03 11:40:18,336 - INFO - Pipeline Completed Successfully
+2026-08-03 11:46:45,191 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-03 11:46:45,191 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-03 11:46:45,208 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-03 11:46:48,752 - WARNING -  * Debugger is active!
+2026-08-03 11:46:48,759 - INFO -  * Debugger PIN: 112-443-799
+2026-08-03 11:51:15,907 - INFO -  * Detected change in 'C:\\Users\\pc\\Documents\\Data_preprocessing_pipeline\\app.py', reloading
+2026-08-03 11:51:16,249 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-03 11:51:19,029 - WARNING -  * Debugger is active!
+2026-08-03 11:51:19,034 - INFO -  * Debugger PIN: 112-443-799
+2026-08-03 11:53:30,833 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-03 11:53:30,833 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-03 11:53:30,849 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-03 11:53:33,677 - WARNING -  * Debugger is active!
+2026-08-03 11:53:33,687 - INFO -  * Debugger PIN: 112-443-799
+2026-08-06 09:58:29,706 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-06 09:58:29,755 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 09:58:29,905 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-06 09:58:35,282 - WARNING -  * Debugger is active!
+2026-08-06 09:58:35,427 - INFO -  * Debugger PIN: 112-443-799
+2026-08-06 10:06:09,733 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-06 10:06:09,733 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 10:06:09,753 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-06 10:06:13,062 - WARNING -  * Debugger is active!
+2026-08-06 10:06:13,067 - INFO -  * Debugger PIN: 112-443-799
+2026-08-06 10:09:24,070 - INFO -  * Detected change in 'C:\\Users\\pc\\Documents\\Data_preprocessing_pipeline\\app.py', reloading
+2026-08-06 10:09:24,680 - INFO -  * Restarting with watchdog (windowsapi)
+2026-08-06 10:09:42,244 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-06 10:09:42,244 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 10:16:30,667 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-08-06 10:16:30,667 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 10:21:10,741 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-06 10:21:10,741 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 11:29:49,446 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-06 11:29:49,457 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 11:32:39,001 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-06 11:32:39,002 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 11:36:33,250 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-06 11:36:33,250 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-06 11:36:45,368 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-06 11:36:45,368 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-07 15:21:49,741 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-07 15:21:49,777 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-07 15:33:27,071 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-07 15:33:27,071 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-07 15:34:35,380 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-07 15:34:35,380 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-07 15:40:34,085 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-08-07 15:40:34,086 - INFO - [33mPress CTRL+C to quit[0m
+2026-08-07 15:44:29,693 - INFO - Serving on http://127.0.0.1:5001
+2026-08-07 15:51:27,207 - INFO - Serving on http://127.0.0.1:5001
+2026-08-07 16:01:12,456 - INFO - Serving on http://127.0.0.1:5001
+2026-08-08 18:25:56,198 - INFO - Serving on http://127.0.0.1:5001
+2026-08-08 18:36:43,117 - INFO - Serving on http://127.0.0.1:5001
+2026-08-08 19:02:27,764 - INFO - Serving on http://127.0.0.1:5001
+2026-08-10 08:41:00,999 - INFO - Serving on http://127.0.0.1:5001
+2026-08-10 08:51:47,374 - INFO - Serving on http://127.0.0.1:5001
+2026-08-10 08:56:51,983 - INFO - Serving on http://127.0.0.1:5001
+2026-08-10 09:25:28,653 - INFO - Serving on http://127.0.0.1:5001
+2026-09-14 17:05:42,144 - INFO - Dataset loaded successfully: C:\Users\pc\Documents\Data_preprocessing_pipeline\data\raw\iris.csv
+2026-09-14 17:05:42,155 - INFO - Dataset Loaded Successfully
+2026-09-14 17:05:42,285 - INFO - Dataset Validation Completed
+2026-09-14 17:05:42,324 - INFO - Original Data Quality Score: 99.4/100
+2026-09-14 17:05:42,338 - INFO - Duplicate Rows Removed: 3
+2026-09-14 17:05:42,346 - INFO - Missing Values Handled
+2026-09-14 17:05:42,358 - INFO - Outlier Detection Completed
+2026-09-14 17:05:45,483 - INFO - Data Visualizations Generated
+2026-09-14 17:05:45,568 - INFO - HTML Report Generated
+2026-09-14 17:05:45,574 - INFO - Categorical Encoding Completed
+2026-09-14 17:05:45,972 - INFO - Feature Scaling Completed
+2026-09-14 17:07:58,506 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5001
+2026-09-14 17:07:58,507 - INFO - [33mPress CTRL+C to quit[0m

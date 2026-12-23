@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Data Processing Report</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <div class="card">
+        <h1>🎉 Processing Complete</h1>
+
+        <p>
+            Your dataset has been successfully cleaned,
+            transformed and analyzed.
+        </p>
+    </div>
+
+
+    <!-- QUALITY SCORE -->
+    <div class="card">
+
+        <h2>⭐ Data Quality Score</h2>
+
+        <div class="score">
+            {{ score }}/100
+        </div>
+
+        <p>
+            This score represents the quality of the cleaned dataset
+            after handling missing values and duplicate records.
+        </p>
+
+    </div>
+
+
+    <!-- DATASET INFORMATION -->
+    <div class="card">
+
+        <h2>📄 Dataset Information</h2>
+
+        <p>
+            <strong>Uploaded File:</strong>
+            {{ filename }}
+        </p>
+
+        <p>
+            <strong>Original Location:</strong>
+            data/raw/{{ filename }}
+        </p>
+
+        <p>
+            <strong>Cleaned Dataset:</strong>
+            data/processed/cleaned_data.csv
+        </p>
+
+        <p>
+            <strong>ML-Ready Dataset:</strong>
+            data/processed/transformed_data.csv
+        </p>
+
+    </div>
+
+
+    <!-- DOWNLOADS -->
+    <div class="card">
+
+        <h2>💾 Download Datasets</h2>
+
+        <p>
+            Choose the version you need.
+        </p>
+
+        <br>
+
+        <a href="/download" class="download-btn">
+            🧹 Download Cleaned Dataset
+        </a>
+
+        <br><br>
+
+        <a href="/download-transformed" class="download-btn">
+            🤖 Download ML-Ready Dataset
+        </a>
+
+    </div>
+
+
+    <!-- REPORT -->
+    <div class="card">
+
+        <h2>📊 Data Analysis Report</h2>
+
+        <p>
+            Visual analysis generated automatically by the pipeline.
+        </p>
+
+
+        <h3>🩹 Missing Value Analysis</h3>
+
+        <img
+            class="chart"
+            src="/reports/images/missing_values.png"
+            alt="Missing Value Chart"
+        >
+
+
+        <h3>📈 Data Distribution</h3>
+
+        <img
+            class="chart"
+            src="/reports/images/distribution.png"
+            alt="Distribution Chart"
+        >
+
+
+        <h3>🔗 Correlation Analysis</h3>
+
+        <img
+            class="chart"
+            src="/reports/images/correlation.png"
+            alt="Correlation Heatmap"
+        >
+
+
+        <h3>📦 Outlier Analysis</h3>
+
+        <img
+            class="chart"
+            src="/reports/images/boxplot.png"
+            alt="Boxplot"
+        >
+
+    </div>
+
+
+    <!-- BACK -->
+    <div class="card">
+
+        <a href="/" class="back-btn">
+            ⬅️ Upload Another Dataset
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
